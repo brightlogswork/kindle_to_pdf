@@ -1,0 +1,7 @@
+pyautogui
+Pillow
+img2pdf
+pytesseract
+pypdf
+reportlab
+pdf2image
